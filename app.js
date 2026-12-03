@@ -845,7 +845,7 @@ function trackWebsiteLikes() {
   onSnapshot(likesRef, snap => {
     const el = document.getElementById("website-like-count");
     if (el) {
-      el.textContent = (snap.data()?.count || 0).toLocaleString();
+    el.textContent = (snap.data()?.count || 0).toLocaleString() + "+";
     }
   });
 }
