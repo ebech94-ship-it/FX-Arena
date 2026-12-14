@@ -102,7 +102,93 @@
         alt="GodSpeed Technologies headquarters, transportation fleet, and core business domains"
         fetchpriority="high"
       />
+   
     </section>
+
+    <!-- THE MEANING BEHIND GODSPEED -->
+    <section class="godspeed-philosophy" aria-label="The meaning behind GodSpeed">
+      <div class="godspeed-philosophy-card">
+        <div class="philosophy-card-text">
+          <span class="philosophy-eyebrow">OUR FOUNDATION · 2 JOHN 1:10–11</span>
+          <h2>The Meaning Behind GodSpeed</h2>
+          <p>More than a name. A purpose. Discover the philosophy that drives us.</p>
+        </div>
+
+        <button
+          type="button"
+          class="philosophy-open-button"
+          id="open-philosophy"
+          aria-haspopup="dialog"
+          aria-controls="godspeed-philosophy-modal"
+          aria-label="Explore the meaning behind GodSpeed"
+        >
+          <span>Explore</span>
+          <span class="philosophy-arrow">↓</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- GODSPEED PHILOSOPHY MODAL -->
+    <div
+      class="philosophy-modal-overlay"
+      id="godspeed-philosophy-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="philosophy-modal-title"
+      aria-hidden="true"
+    >
+      <div class="philosophy-modal">
+        <button
+          type="button"
+          class="philosophy-close"
+          id="close-philosophy"
+          aria-label="Close philosophy"
+        >&times;</button>
+
+        <span class="philosophy-modal-eyebrow">
+          THE FOUNDATION OF OUR IDENTITY
+        </span>
+
+        <h2 id="philosophy-modal-title">Why GodSpeed?</h2>
+
+        <div class="philosophy-divider"></div>
+
+        <h3>Our Scriptural Foundation</h3>
+        <p class="philosophy-scripture">
+          <strong>2 John 1:10–11 (KJV)</strong><br><br>
+          "If there come any unto you, and bring not this doctrine,
+          receive him not into your house, neither bid him God speed:
+          For he that biddeth him God speed is partaker of his evil deeds."
+        </p>
+
+        <h3>Our Understanding</h3>
+        <p>
+          The expression GodSpeed conveys the idea of wishing someone
+          well and supporting their progress. In its biblical context,
+          however, John warns against extending such support to those
+          advancing false teaching.
+        </p>
+
+        <h3>Our Definition</h3>
+        <p class="philosophy-definition">
+          GodSpeed is the act of facilitating someone's journey
+          towards achieving a worthwhile purpose.
+        </p>
+
+        <h3>Our Guiding Principle</h3>
+        <p>
+          Providing the support, resources, opportunities and innovations
+          that help people move forward towards their legitimate goals.
+        </p>
+
+        <div class="philosophy-closing">
+          Making meaningful journeys easier, opportunities more accessible,
+          and progress more achievable.
+        </div>
+
+        <span class="philosophy-signature">GODSPEED TECHNOLOGIES</span>
+      </div>
+    </div>
 
     <!-- ABOUT THE COMPANY -->
     <section class="about-app network-about" id="about">
@@ -913,6 +999,45 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+<script>
+  // GODSPEED PHILOSOPHY MODAL
+  document.addEventListener("DOMContentLoaded", function () {
+    const modal = document.getElementById("godspeed-philosophy-modal");
+    const openButton = document.getElementById("open-philosophy");
+    const closeButton = document.getElementById("close-philosophy");
+
+    if (!modal || !openButton || !closeButton) return;
+
+    function openPhilosophy() {
+      modal.classList.add("show");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      closeButton.focus();
+    }
+
+    function closePhilosophy() {
+      modal.classList.remove("show");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      openButton.focus();
+    }
+
+    openButton.addEventListener("click", openPhilosophy);
+    closeButton.addEventListener("click", closePhilosophy);
+
+    modal.addEventListener("click", function (event) {
+      if (event.target === modal) closePhilosophy();
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && modal.classList.contains("show")) {
+        closePhilosophy();
+      }
+    });
+  });
+</script>
+</body>
+</html>
 
 </body>
 </html>
