@@ -2220,3 +2220,184 @@ img {
     font-size: 25px;
   }
 }
+
+/* GODSPEED INVESTOR OPPORTUNITY CARD */
+.gs-investor-section {
+  padding: 55px 6%;
+  background: #f5f7fa;
+}
+
+.gs-investor-card {
+  position: relative;
+  overflow: hidden;
+  max-width: 1150px;
+  margin: auto;
+  padding: 38px;
+  border-radius: 20px;
+  color: #fff;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(213,179,107,.18), transparent 32%),
+    linear-gradient(135deg, #071426, #102541 65%, #071426);
+  border: 1px solid rgba(194,157,83,.55);
+  box-shadow: 0 20px 55px rgba(7,20,38,.15);
+}
+
+.gs-investor-top,
+.gs-investor-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.gs-investor-tag {
+  color: #e8ca8b;
+  border: 1px solid rgba(213,179,107,.5);
+  border-radius: 30px;
+  padding: 7px 13px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.gs-investor-symbol {
+  font-size: 30px;
+  color: #e5c77e;
+}
+
+.gs-investor-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+}
+
+.gs-investor-eyebrow {
+  margin-top: 30px;
+  color: #d9b76f;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.gs-investor-content h2 {
+  font-size: clamp(29px, 5vw, 48px);
+  line-height: 1.15;
+  margin: 12px 0 18px;
+  letter-spacing: -1px;
+}
+
+.gs-investor-content h2 span {
+  display: block;
+  color: #e5c77e;
+}
+
+.gs-investor-intro {
+  color: #c3cedb;
+  max-width: 720px;
+  font-size: 15px;
+}
+
+.gs-investor-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 32px 0;
+}
+
+.gs-investor-highlights > div {
+  padding: 18px;
+  background: rgba(255,255,255,.045);
+  border: 1px solid rgba(255,255,255,.11);
+  border-radius: 12px;
+}
+
+.gs-highlight-icon {
+  display: block;
+  color: #d9b76f;
+  font-size: 12px;
+  margin-bottom: 12px;
+  font-weight: 800;
+}
+
+.gs-investor-highlights strong {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.gs-investor-highlights small {
+  color: #b7c3d1;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.gs-investor-bottom {
+  border-top: 1px solid rgba(213,179,107,.3);
+  padding-top: 25px;
+}
+
+.gs-investor-bottom h3 {
+  font-size: 19px;
+  color: #f0dba8;
+}
+
+.gs-investor-bottom p {
+  color: #b7c3d1;
+  font-size: 12px;
+  max-width: 430px;
+  margin-top: 5px;
+}
+
+.gs-investor-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 14px 19px;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #f0d99f, #bd9650);
+  color: #101b2b;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .4px;
+  transition: .25s;
+  text-align: center;
+}
+
+.gs-investor-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(213,179,107,.2);
+}
+
+.gs-investor-watermark {
+  position: absolute;
+  right: 15px;
+  bottom: -75px;
+  font-size: 230px;
+  font-weight: 900;
+  color: rgba(255,255,255,.025);
+  pointer-events: none;
+}
+
+@media (max-width: 700px) {
+  .gs-investor-section {
+    padding: 35px 4%;
+  }
+
+  .gs-investor-card {
+    padding: 24px 19px;
+  }
+
+  .gs-investor-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .gs-investor-bottom {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .gs-investor-button {
+    width: 100%;
+  }
+}

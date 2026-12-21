@@ -1,0 +1,613 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Investor Opportunities | GodSpeed Technologies</title>
+
+  <meta name="description" content="Explore early-stage investment and strategic partnership opportunities with GodSpeed Technologies. Discover our products, business ecosystem and growth vision.">
+
+  <meta name="theme-color" content="#071426">
+
+  <style>
+    :root {
+      --navy: #071426;
+      --navy-light: #10233d;
+      --gold: #d5b36b;
+      --gold-light: #f2dda8;
+      --white: #ffffff;
+      --muted: #aebbc9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f9;
+      color: #172337;
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .investor-header {
+      background: var(--navy);
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      border-bottom: 1px solid rgba(213,179,107,.3);
+    }
+
+    .investor-logo {
+      color: white;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .investor-logo span {
+      color: var(--gold);
+    }
+
+    .back-home {
+      color: var(--gold-light);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .investor-hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(213,179,107,.15), transparent 35%),
+        linear-gradient(135deg, #071426, #10233d 70%, #071426);
+      color: white;
+      padding: 85px 7% 95px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .investor-hero-content {
+      max-width: 850px;
+      margin: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      margin-bottom: 18px;
+    }
+
+    .investor-hero h1 {
+      font-size: clamp(34px, 6vw, 65px);
+      line-height: 1.12;
+      margin-bottom: 25px;
+      letter-spacing: -1.5px;
+    }
+
+    .investor-hero h1 span {
+      color: var(--gold-light);
+    }
+
+    .investor-hero p {
+      color: #c7d1de;
+      max-width: 690px;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .gold-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: linear-gradient(135deg, #f0d99f, #bd9650);
+      color: #101b2b;
+      padding: 15px 24px;
+      border-radius: 7px;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: .5px;
+      transition: .25s;
+    }
+
+    .gold-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(213,179,107,.2);
+    }
+
+    .investor-container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    .section {
+      padding: 70px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(25px, 4vw, 36px);
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .section-heading p {
+      color: #647184;
+      max-width: 720px;
+    }
+
+    .opportunity-intro {
+      background: white;
+      border: 1px solid #e4e8ee;
+      border-radius: 14px;
+      padding: 30px;
+      box-shadow: 0 12px 35px rgba(15,35,60,.05);
+    }
+
+    .opportunity-intro p {
+      color: #526174;
+      margin-bottom: 15px;
+    }
+
+    .opportunity-intro p:last-child {
+      margin-bottom: 0;
+    }
+
+    .opportunity-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .opportunity-card {
+      background: white;
+      border: 1px solid #e4e8ee;
+      border-radius: 12px;
+      padding: 25px;
+      transition: .25s;
+    }
+
+    .opportunity-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+    }
+
+    .opportunity-number {
+      color: #b48c42;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .opportunity-card h3 {
+      color: var(--navy);
+      margin: 10px 0;
+      font-size: 19px;
+    }
+
+    .opportunity-card p {
+      color: #657184;
+      font-size: 14px;
+    }
+
+    .products-panel {
+      background: var(--navy);
+      border-radius: 16px;
+      padding: 35px;
+      color: white;
+      margin-top: 15px;
+    }
+
+    .products-panel h2 {
+      color: var(--gold-light);
+      margin-bottom: 10px;
+    }
+
+    .products-panel > p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    .product-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .product-item {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .product-item h3 {
+      color: var(--gold-light);
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .product-item p {
+      color: #c3ccda;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    .product-item a {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .participation-section {
+      background: #fff;
+      border-top: 1px solid #e5e9ef;
+      border-bottom: 1px solid #e5e9ef;
+    }
+
+    .participation-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .participation-card {
+      padding: 25px;
+      background: #f7f8fa;
+      border-radius: 12px;
+      border: 1px solid #e8ebf0;
+    }
+
+    .participation-card h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+
+    .participation-card p {
+      color: #657184;
+      font-size: 14px;
+    }
+
+    .investor-cta {
+      background:
+        radial-gradient(circle at 90% 20%, rgba(213,179,107,.16), transparent 35%),
+        var(--navy);
+      color: white;
+      text-align: center;
+      padding: 65px 25px;
+      border-radius: 16px;
+      margin: 60px auto;
+    }
+
+    .investor-cta h2 {
+      font-size: clamp(25px, 4vw, 37px);
+      color: var(--gold-light);
+      margin-bottom: 15px;
+    }
+
+    .investor-cta p {
+      color: #c5cfdb;
+      max-width: 650px;
+      margin: 0 auto 25px;
+    }
+
+    .investor-note {
+      font-size: 12px;
+      color: #8390a0;
+      margin-top: 20px;
+    }
+
+    .investor-footer {
+      background: #06101f;
+      color: #aab5c3;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 12px;
+    }
+
+    .investor-footer strong {
+      color: var(--gold);
+    }
+
+    @media (max-width: 700px) {
+      .investor-hero {
+        padding: 65px 6%;
+      }
+
+      .opportunity-grid,
+      .product-list,
+      .participation-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .opportunity-intro,
+      .products-panel {
+        padding: 23px;
+      }
+
+      .investor-header {
+        padding: 16px 5%;
+      }
+
+      .section {
+        padding: 50px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="investor-header">
+    <a href="index.html" class="investor-logo">
+      GS GODSPEED <span>TECHNOLOGIES</span>
+    </a>
+
+    <a href="index.html" class="back-home">← Back to Home</a>
+  </header>
+
+  <main>
+
+    <section class="investor-hero">
+      <div class="investor-hero-content">
+
+        <p class="eyebrow">STRATEGIC INVESTMENT & PARTNERSHIPS</p>
+
+        <h1>
+          An Ecosystem of Ideas.
+          <span>Opportunities to Build.</span>
+        </h1>
+
+        <p>
+          GodSpeed Technologies is developing a growing portfolio
+          of technology products and business initiatives designed
+          to address practical needs, create value and unlock
+          opportunities across multiple sectors.
+        </p>
+
+        <a href="#opportunity" class="gold-button">
+          DISCOVER THE OPPORTUNITY →
+        </a>
+
+      </div>
+    </section>
+
+    <div class="investor-container">
+
+      <section class="section" id="opportunity">
+
+        <div class="section-heading">
+          <p class="eyebrow">THE OPPORTUNITY</p>
+          <h2>Why GodSpeed Technologies?</h2>
+          <p>
+            We are building beyond a single product.
+            Our ambition is to develop an interconnected business
+            ecosystem with multiple avenues for growth.
+          </p>
+        </div>
+
+        <div class="opportunity-intro">
+
+          <p>
+            GodSpeed Technologies focuses on developing practical
+            solutions across technology, education, healthcare,
+            transportation, commerce and community development.
+          </p>
+
+          <p>
+            Rather than depending on a single venture, our long-term
+            vision is to build and grow multiple businesses and
+            platforms under one coordinated company.
+          </p>
+
+          <p>
+            We believe this creates room for different commercial
+            opportunities, strategic collaborations and expansion
+            as individual ventures mature.
+          </p>
+
+        </div>
+
+        <div class="opportunity-grid">
+
+          <article class="opportunity-card">
+            <span class="opportunity-number">01 / PORTFOLIO</span>
+            <h3>Products Already in Development</h3>
+            <p>
+              Our work includes developed digital platforms and
+              products at different stages of operation and development.
+            </p>
+          </article>
+
+          <article class="opportunity-card">
+            <span class="opportunity-number">02 / MARKETS</span>
+            <h3>Multiple Business Sectors</h3>
+            <p>
+              Our ecosystem explores technology, education,
+              transportation, commerce and other practical needs.
+            </p>
+          </article>
+
+          <article class="opportunity-card">
+            <span class="opportunity-number">03 / EXPANSION</span>
+            <h3>Room for Commercial Growth</h3>
+            <p>
+              Opportunities to strengthen existing products,
+              reach new customers, develop distribution and
+              expand into additional markets.
+            </p>
+          </article>
+
+          <article class="opportunity-card">
+            <span class="opportunity-number">04 / PARTNERSHIP</span>
+            <h3>Strategic Participation</h3>
+            <p>
+              We welcome conversations with people who can contribute
+              capital, expertise, networks and valuable partnerships.
+            </p>
+          </article>
+
+        </div>
+
+      </section>
+
+      <section class="section">
+
+        <div class="products-panel">
+
+          <p class="eyebrow">OUR EXISTING WORK</p>
+
+          <h2>Ideas Are Becoming Products.</h2>
+
+          <p>
+            Explore some of the platforms being built within
+            the GodSpeed Technologies ecosystem.
+          </p>
+
+          <div class="product-list">
+
+            <article class="product-item">
+              <h3>GS Scholar</h3>
+              <p>
+                A school management platform supporting academic
+                administration and results management.
+              </p>
+              <a href="https://gs-school.vercel.app" target="_blank" rel="noopener noreferrer">
+                EXPLORE PLATFORM ↗
+              </a>
+            </article>
+
+            <article class="product-item">
+              <h3>FX Arena</h3>
+              <p>
+                A forex trading simulation and tournament
+                platform for practising trading strategies.
+              </p>
+              <a href="https://play.google.com/store/apps/details?id=com.ebeh.fxa.playstore" target="_blank" rel="noopener noreferrer">
+                VIEW ON GOOGLE PLAY ↗
+              </a>
+            </article>
+
+            <article class="product-item">
+              <h3>GS Mobility</h3>
+              <p>
+                A developing mobility platform connecting
+                passengers, transport operators and services.
+              </p>
+              <a href="gs-mobility.html">
+                EXPLORE PROJECT ↗
+              </a>
+            </article>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="section participation-section">
+
+        <div class="section-heading">
+          <p class="eyebrow">WAYS TO PARTICIPATE</p>
+          <h2>Where Could You Come In?</h2>
+          <p>
+            We are interested in conversations with individuals
+            and organizations capable of contributing to the
+            company's next stage of growth.
+          </p>
+        </div>
+
+        <div class="participation-grid">
+
+          <article class="participation-card">
+            <h3>Capital Investment</h3>
+            <p>
+              Discuss potential equity or other appropriately
+              structured company-level financing arrangements,
+              subject to due diligence and agreement.
+            </p>
+          </article>
+
+          <article class="participation-card">
+            <h3>Strategic Partnerships</h3>
+            <p>
+              Explore business alliances, market access,
+              distribution, institutional relationships and
+              commercial collaborations.
+            </p>
+          </article>
+
+          <article class="participation-card">
+            <h3>Expertise & Networks</h3>
+            <p>
+              Contribute professional experience, technical
+              knowledge, industry connections and strategic
+              guidance to support business development.
+            </p>
+          </article>
+
+        </div>
+
+      </section>
+
+      <section class="investor-cta">
+
+        <p class="eyebrow">LET'S DISCUSS WHAT'S POSSIBLE</p>
+
+        <h2>See an Opportunity Worth Exploring?</h2>
+
+        <p>
+          If our vision, products or business direction align
+          with your investment interests, expertise or strategic
+          objectives, we would welcome a conversation.
+        </p>
+
+        <a href="contact.html" class="gold-button">
+          START A CONVERSATION →
+        </a>
+
+        <p class="investor-note">
+          All investment discussions are preliminary and subject
+          to appropriate due diligence, formal agreements and
+          applicable regulatory requirements. This page is not
+          a public offer or solicitation to purchase securities.
+        </p>
+
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="investor-footer">
+    <p>
+      <strong>GODSPEED TECHNOLOGIES</strong>
+      · One Ecosystem. Multiple Opportunities.
+    </p>
+
+    <p>Powered by GodSpeed Technologies · Cameroon</p>
+
+    <p>© 2026 GodSpeed Technologies. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
