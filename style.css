@@ -2710,3 +2710,19 @@ img {
   background: #e3c47f;
   color: #101b2b;
 }
+
+/* WEBSITE ENGAGEMENT NUMBERS */
+.engagement-stat h3 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -1.5px;
+}
+
+/* FINANCIAL GIFT COUNTERS */
+.gift-stat strong {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -1px;
+}
