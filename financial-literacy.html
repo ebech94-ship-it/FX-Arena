@@ -9,6 +9,22 @@
 
   <meta name="description" content="A free financial literacy gift from GodSpeed Technologies. Learn about money, saving, banking, shares, investment, debt and financial independence.">
 
+
+<!-- WHATSAPP, FACEBOOK AND SOCIAL SHARING PREVIEW -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GodSpeed Technologies">
+<meta property="og:title" content="Your Money. Your Future. | A Free 2027 Gift">
+<meta property="og:description" content="Understand money, shares, saving, banking,  shareholders, dividends and investment in at most 10mins. A free financial education gift from GodSpeed Technologies.">
+<meta property="og:url" content="https://republic.beauty/financial-literacy.html">
+<meta property="og:image" content="https://republic.beauty/images/gift.png">
+<meta property="og:image:alt" content="The CEO's 2027 Next Generation Financial Literacy Gift from GodSpeed Technologies">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your Money. Your Future.">
+<meta name="twitter:description" content="Learn about money, shares, investment and financial decisions through this free new year's gift.">
+<meta name="twitter:image" content="https://republic.beauty/images/gift.png">
+
+
   <link rel="stylesheet" href="style.css">
 
   <style>
@@ -721,11 +737,45 @@ Remember: First, seek opportunities to earn. Then, learn to manage what you earn
 
   <script>
    
+
 async function shareFinancialGift() {
+  const giftUrl = "https://republic.beauty/financial-literacy.html";
+
   const shareData = {
-    title: "Your Money. Your Future.",
-    text: "Discover this free financial literacy gift from GodSpeed Technologies. Learn about saving, banking, shares, investment and more.",
-    url: window.location.href
+    title: "Your Money. Your Future. | GodSpeed Technologies",
+
+    text: `🎁 THE CEO'S FREE NEW YEAR GIFT TO THE NEXT GENERATION!
+
+Do you understand how money works?
+
+Do you know what shares are, how people become shareholders, how dividends work, and how ordinary people can participate in business ownership?
+
+Financial knowledge is not only for the wealthy. Everyone deserves the opportunity to learn.
+
+GodSpeed Technologies invites you to explore EIGHT practical financial lessons covering:
+
+📚 Understanding Money
+💰 Saving and Financial Discipline
+🏦 Banking and Credit Unions
+📈 Shares, Shareholders and Dividends
+💼 Investment and Risk
+📉 Debt and Borrowing
+🎯 Financial Goals and Independence
+
+No registration. No payment. Just knowledge.
+
+Discover your FREE financial learning gift here:
+
+${giftUrl}
+
+Read it. Understand it. Apply it. SHARE IT.
+
+Someone you share this with may discover something that changes how they think about money.
+
+— GODSPEED TECHNOLOGIES
+One Ecosystem. Multiple Opportunities.`,
+
+    url: giftUrl
   };
 
   try {
@@ -737,17 +787,20 @@ async function shareFinancialGift() {
       }
 
     } else if (navigator.clipboard) {
-      await navigator.clipboard.writeText(shareData.url);
+      await navigator.clipboard.writeText(
+        shareData.text + "\n" + giftUrl
+      );
 
       if (window.trackGiftShare) {
         await window.trackGiftShare();
       }
 
-      alert("Page link copied. Share it with someone!");
+      alert("Gift message copied! Share it with someone.");
 
     } else {
-      alert("Copy this page's address and share it with someone.");
+      alert("Please copy and share this link: " + giftUrl);
     }
+
   } catch (error) {
     if (error.name !== "AbortError") {
       console.error("Sharing failed:", error);
@@ -755,6 +808,7 @@ async function shareFinancialGift() {
     }
   }
 }
+
    </script>
 
   <script type="module" src="financial-literacy-stats.js"></script>
