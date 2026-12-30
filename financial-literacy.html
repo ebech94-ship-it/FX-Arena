@@ -739,11 +739,10 @@ Remember: First, seek opportunities to earn. Then, learn to manage what you earn
    
 
 async function shareFinancialGift() {
- const giftUrl = "https://www.republic.beauty/gift-share.html";
+  const giftUrl = "https://www.republic.beauty/gift-share.html";
+  const giftImageUrl = "https://www.republic.beauty/images/gift.jpg";
 
-  const shareData = {
-    title: "Your Money. Your Future. | GodSpeed Technologies",
-    text: `🎁 THE CEO'S NEW YEAR GIFT!
+  const shareMessage = `🎁 THE CEO'S NEW YEAR GIFT!
 
 NEXT GENERATION WEALTH CHALLENGE — IN JUST 10 MINUTES!
 
@@ -755,24 +754,54 @@ Learn today. Make wiser financial decisions tomorrow.
 ${giftUrl}
 
 — GODSPEED TECHNOLOGIES
-One Ecosystem. Multiple Opportunities.`
-  };
+One Ecosystem. Multiple Opportunities.`;
 
   try {
-    if (navigator.share) {
-      await navigator.share(shareData);
-      if (window.trackGiftShare) await window.trackGiftShare();
-    } else {
-      await navigator.clipboard.writeText(shareData.text);
-      if (window.trackGiftShare) await window.trackGiftShare();
-      alert("Gift message copied!");
+    const response = await fetch(giftImageUrl);
+
+    if (!response.ok) {
+      throw new Error("Could not load gift image.");
     }
+
+    const imageBlob = await response.blob();
+
+    const giftFile = new File(
+      [imageBlob],
+      "gift.jpg",
+      { type: "image/jpeg" }
+    );
+
+    if (
+      navigator.share &&
+      navigator.canShare &&
+      navigator.canShare({ files: [giftFile] })
+    ) {
+      await navigator.share({
+        title: "Your Money. Your Future. | GodSpeed Technologies",
+        text: shareMessage,
+        files: [giftFile]
+      });
+
+      if (window.trackGiftShare) {
+        await window.trackGiftShare();
+      }
+
+    } else {
+      await navigator.clipboard.writeText(shareMessage);
+
+      alert(
+        "Your message was copied. This browser does not support sharing the gift image as an attachment."
+      );
+    }
+
   } catch (error) {
     if (error.name !== "AbortError") {
-      console.error("Sharing failed:", error);
+      console.error("Gift sharing failed:", error);
+      alert("Unable to share the gift image. Please try again.");
     }
   }
 }
+
    </script>
 
   <script type="module" src="financial-literacy-stats.js"></script>
