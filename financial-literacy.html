@@ -1,0 +1,703 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Your Money. Your Future. | GodSpeed Technologies</title>
+
+  <meta name="description" content="A free financial literacy gift from GodSpeed Technologies. Learn about money, saving, banking, shares, investment, debt and financial independence.">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .financial-page {
+      background: #f5f7fa;
+      color: #172437;
+      min-height: 100vh;
+      padding-bottom: 45px;
+    }
+
+    .financial-header {
+      background: #101b2b;
+      padding: 17px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .financial-brand {
+      color: #f0dba8;
+      font-size: 15px;
+      font-weight: 900;
+      text-decoration: none;
+    }
+
+    .financial-home {
+      color: #fff;
+      font-size: 12px;
+      text-decoration: none;
+      border: 1px solid rgba(240,217,159,.5);
+      padding: 9px 14px;
+      border-radius: 5px;
+    }
+
+    .financial-hero {
+      background: linear-gradient(125deg, #101b2b, #203b59);
+      color: white;
+      text-align: center;
+      padding: 65px 6% 55px;
+    }
+
+    .financial-hero-label {
+      color: #f0dba8;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .financial-hero h1 {
+      font-size: clamp(32px, 5vw, 55px);
+      line-height: 1.12;
+      margin: 18px 0;
+      font-weight: 900;
+    }
+
+    .financial-hero h1 span {
+      color: #e3c47f;
+    }
+
+    .financial-hero p {
+      max-width: 690px;
+      margin: auto;
+      color: #d3dce7;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .financial-main {
+      max-width: 900px;
+      margin: 35px auto;
+      padding: 0 20px;
+    }
+
+    .financial-intro {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .financial-intro h2 {
+      color: #14243a;
+      font-size: 25px;
+      margin-bottom: 12px;
+    }
+
+    .financial-intro p {
+      color: #596777;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .financial-message {
+      background: #fff;
+      border-left: 4px solid #bd9650;
+      padding: 19px 22px;
+      margin: 25px 0 35px;
+      border-radius: 7px;
+      color: #26384c;
+      font-size: 15px;
+      line-height: 1.7;
+      box-shadow: 0 5px 20px rgba(16,27,43,.04);
+    }
+
+    .financial-message strong {
+      color: #9b742f;
+    }
+
+    .financial-lessons-title {
+      font-size: 22px;
+      color: #14243a;
+      margin-bottom: 8px;
+    }
+
+    .financial-lessons-subtitle {
+      color: #647184;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .financial-lesson {
+      background: #fff;
+      border: 1px solid #e1e6ed;
+      border-radius: 9px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 12px rgba(16,27,43,.035);
+    }
+
+    .financial-lesson summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 19px 20px;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      color: #172b43;
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    .financial-lesson summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .financial-lesson summary::after {
+      content: "+";
+      margin-left: auto;
+      color: #a47d3b;
+      font-size: 23px;
+      font-weight: 500;
+    }
+
+    .financial-lesson[open] summary::after {
+      content: "−";
+    }
+
+    .lesson-number {
+      color: #a47d3b;
+      font-size: 12px;
+      font-weight: 900;
+      min-width: 25px;
+    }
+
+    .lesson-content {
+      border-top: 1px solid #edf0f4;
+      padding: 20px;
+      color: #4b5969;
+      font-size: 14px;
+      line-height: 1.85;
+    }
+
+    .lesson-content h3 {
+      color: #172b43;
+      font-size: 16px;
+      margin: 15px 0 6px;
+    }
+
+    .lesson-content p {
+      margin-bottom: 12px;
+    }
+
+    .lesson-content ul {
+      padding-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    .lesson-content li {
+      margin-bottom: 7px;
+    }
+
+    .financial-note {
+      background: #f5f1e8;
+      border-radius: 6px;
+      padding: 13px 15px;
+      color: #66532f;
+      margin-top: 14px;
+    }
+
+    .financial-closing {
+      margin-top: 35px;
+      padding: 28px 22px;
+      text-align: center;
+      background: #101b2b;
+      color: white;
+      border-radius: 10px;
+    }
+
+    .financial-closing h2 {
+      color: #f0dba8;
+      font-size: 23px;
+      margin-bottom: 12px;
+    }
+
+    .financial-closing p {
+      color: #d1d9e3;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .financial-share {
+      display: inline-block;
+      margin-top: 18px;
+      background: #e3c47f;
+      color: #101b2b;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 900;
+      text-decoration: none;
+      border: 0;
+      cursor: pointer;
+    }
+
+    .financial-footer {
+      text-align: center;
+      color: #788596;
+      font-size: 12px;
+      line-height: 1.8;
+      padding: 25px 15px 0;
+    }
+
+    @media (max-width: 600px) {
+      .financial-header {
+        padding: 14px 4%;
+      }
+
+      .financial-hero {
+        padding: 45px 6% 40px;
+      }
+
+      .financial-main {
+        padding: 0 13px;
+        margin-top: 25px;
+      }
+
+      .financial-lesson summary {
+        padding: 16px 13px;
+        font-size: 13px;
+      }
+
+      .lesson-content {
+        padding: 16px 14px;
+      }
+    }
+  </style>
+</head>
+
+<body class="financial-page">
+
+  <header class="financial-header">
+    <a href="index.html" class="financial-brand">
+      GODSPEED TECHNOLOGIES
+    </a>
+
+    <a href="index.html" class="financial-home">
+      ← Back to Home
+    </a>
+  </header>
+
+  <section class="financial-hero">
+    <div class="financial-hero-label">
+      🎁 THE CEO'S NEW YEAR GIFT · 2027
+    </div>
+
+    <h1>
+      YOUR MONEY.<br>
+      <span>YOUR FUTURE.</span>
+    </h1>
+
+    <p>
+      Don't grow older without growing financially wiser.
+      Understand money, develop better financial habits
+      and learn to make informed decisions about your future.
+    </p>
+  </section>
+
+  <main class="financial-main">
+
+    <section class="financial-intro">
+      <h2>Welcome to Your Financial Learning Journey</h2>
+
+      <p>
+        Financial knowledge should not be reserved for people
+        who already have money. Everyone deserves the opportunity
+        to understand how money works and how financial decisions
+        can shape their future.
+      </p>
+    </section>
+
+    <div class="financial-message">
+      <strong>A message from the CEO:</strong><br>
+      Don't wait until financial hardship teaches you what
+      financial education could have taught you earlier.
+      Start learning today. Your future decisions matter.
+    </div>
+
+    <h2 class="financial-lessons-title">📚 Explore the Eight Lessons</h2>
+
+    <p class="financial-lessons-subtitle">
+      Open each topic to begin. Take your time and learn at your own pace.
+    </p>
+
+    <details class="financial-lesson">
+      <summary>
+        <span class="lesson-number">01</span>
+        Understanding Money
+      </summary>
+      <div class="lesson-content">
+        <p>
+          Money is a medium of exchange. It allows people to
+          obtain goods and services without directly exchanging
+          one product for another.
+        </p>
+
+        <h3>Why does money matter?</h3>
+        <p>
+          Money helps us meet our needs, plan for the future,
+          support our families and participate in economic activities.
+          But having money and knowing how to manage it are two
+          different things.
+        </p>
+
+        <h3>Important things to understand</h3>
+        <ul>
+          <li>Income is money received from work, business or other sources.</li>
+          <li>Expenses are the things we spend money on.</li>
+          <li>Purchasing power describes what money can buy.</li>
+          <li>Inflation means prices generally rise over time, reducing purchasing power.</li>
+        </ul>
+
+        <div class="financial-note">
+          💡 Financial wisdom begins when you understand where your
+          money comes from, where it goes and what it can do.
+        </div>
+      </div>
+    </details>
+
+    <details class="financial-lesson">
+      <summary>
+        <span class="lesson-number">02</span>
+        Saving and Building Financial Discipline
+      </summary>
+      <div class="lesson-content">
+        <p>
+          Saving means setting aside part of your income instead
+          of spending everything immediately.
+        </p>
+
+        <h3>Why should you save?</h3>
+        <ul>
+          <li>To prepare for unexpected expenses.</li>
+          <li>To work towards important personal goals.</li>
+          <li>To reduce dependence on borrowing.</li>
+          <li>To develop discipline in handling money.</li>
+        </ul>
+
+        <h3>Start with what you have</h3>
+        <p>
+          Imagine receiving 10,000 FCFA. Instead of spending
+          everything, you could decide in advance to set aside
+          1,000 FCFA. The amount is small, but the habit matters.
+        </p>
+
+        <div class="financial-note">
+          💡 Saving is not only about how much you earn.
+          It is also about the decisions you make with what you earn.
+        </div>
+      </div>
+    </details>
+
+    <details class="financial-lesson">
+      <summary>
+        <span class="lesson-number">03</span>
+        Spending, Needs and Wants
+      </summary>
+      <div class="lesson-content">
+        <p>
+          Every financial decision involves choices.
+          Understanding the difference between needs and wants
+          helps you use limited resources wisely.
+        </p>
+
+        <h3>Needs</h3>
+        <p>
+          These are essential things such as food, basic clothing,
+          shelter, education and necessary healthcare.
+        </p>
+
+        <h3>Wants</h3>
+        <p>
+          These are things that may improve comfort or enjoyment
+          but are not always essential, such as upgrading a phone
+          when your current one still works.
+        </p>
+
+        <h3>Before spending, ask yourself:</h3>
+        <ul>
+          <li>Do I really need this right now?</li>
+          <li>Can I afford it without neglecting something important?</li>
+          <li>Will this purchase help or delay my financial goals?</li>
+        </ul>
+
+        <div class="financial-note">
+          💡 Financial discipline does not mean never enjoying life.
+          It means learning to balance enjoyment with responsibility.
+        </div>
+      </div>
+    </details>
+
+    <details class="financial-lesson">
+      <summary>
+        <span class="lesson-number">04</span>
+        Banking and Credit Unions
+      </summary>
+      <div class="lesson-content">
+        <p>
+          Banks and credit unions provide financial services
+          that help people save, transfer and manage money.
+          Their structures and services can differ.
+        </p>
+
+        <h3>Common services</h3>
+        <ul>
+          <li>Savings accounts for keeping money.</li>
+          <li>Payment and transfer services.</li>
+          <li>Loans, subject to eligibility and repayment conditions.</li>
+          <li>Financial information and account statements.</li>
+        </ul>
+
+        <h3>Questions to ask before opening an account</h3>
+        <ul>
+          <li>Are there account opening or maintenance fees?</li>
+          <li>What are the withdrawal conditions?</li>
+          <li>Does the account earn interest or dividends?</li>
+          <li>What protections apply if the institution experiences difficulties?</li>
+        </ul>
+
+        <div class="financial-note">
+          💡 Never sign a financial agreement you do not understand.
+          Ask questions and read the conditions.
+        </div>
+      </div>
+    </details>
+
+    <details class="financial-lesson">
+      <summary>
+        <span class="lesson-number">05</span>
+        Shares, Shareholders and Dividends
+      </summary>
+      <div class="lesson-content">
+        <p>
+          A share represents a unit of ownership in a company
+          or organisation that issues shares. A person who owns
+          shares is called a shareholder.
+        </p>
+
+        <h3>What is a dividend?</h3>
+        <p>
+          A dividend is a distribution of part of a company's
+          profits to shareholders when the company declares one.
+          Not every company pays dividends, and payments are not guaranteed.
+        </p>
+
+        <h3>Understand the differences</h3>
+        <ul>
+          <li>Some cooperatives offer membership shares under their own rules.</li>
+          <li>Private companies may issue shares to approved investors.</li>
+          <li>Publicly traded shares can be bought and sold through regulated markets.</li>
+        </ul>
+
+        <div class="financial-note">
+          ⚠️ Owning shares does not guarantee profit. Share values
+          can fall, dividends may not be paid, and you may lose money.
+          Always understand the organisation and its rules.
+        </div>
+      </div>
+    </details>
+
+    <details class="financial-lesson">
+      <summary>
+        <span class="lesson-number">06</span>
+        Investment and Risk
+      </summary>
+      <div class="lesson-content">
+        <p>
+          Investing means committing money or other resources
+          with the expectation of receiving a future benefit.
+          That benefit is never guaranteed.
+        </p>
+
+        <h3>Examples of investments</h3>
+        <ul>
+          <li>Starting or expanding a business.</li>
+          <li>Buying shares or other financial securities.</li>
+          <li>Investing in certain savings or fixed-income products.</li>
+          <li>Developing skills and education that may improve future opportunities.</li>
+        </ul>
+
+        <h3>Understand risk before investing</h3>
+        <p>
+          Risk is the possibility that an investment will perform
+          differently from what you expect, including losing some
+          or all of the money invested.
+        </p>
+
+        <ul>
+          <li>Research before committing money.</li>
+          <li>Understand how returns are supposed to be generated.</li>
+          <li>Be suspicious of guaranteed high returns.</li>
+          <li>Never invest money you cannot afford to lose without understanding the consequences.</li>
+        </ul>
+
+        <div class="financial-note">
+          ⚠️ If an opportunity promises unusually high returns
+          with no risk, investigate carefully. It could be a scam.
+        </div>
+      </div>
+    </details>
+
+    <details class="financial-lesson">
+      <summary>
+        <span class="lesson-number">07</span>
+        Debt and Borrowing
+      </summary>
+      <div class="lesson-content">
+        <p>
+          Borrowing means receiving money or resources now
+          with an obligation to repay them later, usually under
+          agreed conditions.
+        </p>
+
+        <h3>Before taking a loan, understand:</h3>
+        <ul>
+          <li>The total amount you must repay.</li>
+          <li>The interest rate and additional charges.</li>
+          <li>The repayment period and instalment dates.</li>
+          <li>The consequences of late or missed payments.</li>
+        </ul>
+
+        <h3>Responsible borrowing</h3>
+        <p>
+          Borrow for a clear reason and assess whether your
+          expected income can comfortably cover repayment.
+          Avoid borrowing simply to maintain appearances or
+          finance unnecessary spending.
+        </p>
+
+        <div class="financial-note">
+          💡 A loan is not extra income. It is money that must
+          be repaid under agreed conditions.
+        </div>
+      </div>
+    </details>
+
+    <details class="financial-lesson">
+      <summary>
+        <span class="lesson-number">08</span>
+        Financial Goals and Independence
+      </summary>
+      <div class="lesson-content">
+        <p>
+          Financial goals give direction to your money decisions.
+          They help you move from simply receiving and spending
+          money towards planning and building stability.
+        </p>
+
+        <h3>Examples of financial goals</h3>
+        <ul>
+          <li>Saving towards school fees or further education.</li>
+          <li>Building an emergency fund.</li>
+          <li>Starting a small business.</li>
+          <li>Reducing outstanding debt.</li>
+          <li>Preparing for future family responsibilities.</li>
+        </ul>
+
+        <h3>Make your goals practical</h3>
+        <p>
+          Give each goal a clear purpose, an estimated amount
+          and a realistic time frame. Review your progress and
+          adjust your plan when circumstances change.
+        </p>
+
+        <div class="financial-note">
+          💡 Financial independence is not necessarily about
+          becoming wealthy. It includes having the knowledge,
+          discipline and resources to make responsible choices
+          and manage your financial responsibilities.
+        </div>
+      </div>
+    </details>
+
+    <section class="financial-closing">
+      <h2>✨ Your Financial Future Starts With Knowledge</h2>
+
+      <p>
+        You do not need to know everything today.
+        You only need to be willing to learn, ask questions
+        and make better-informed decisions as you grow.
+      </p>
+
+      <p>
+        Read. Understand. Apply. Share the knowledge.
+      </p>
+
+     <div class="financial-actions">
+
+  <button class="financial-share" onclick="shareFinancialGift()">
+    📲 Share This Gift
+  </button>
+
+  <a
+    href="financial-literacy-guide.pdf"
+    class="financial-download"
+    download="GodSpeed-Financial-Literacy-Guide.pdf"
+    onclick="trackGiftDownload()"
+  >
+    ↓ Download Free Guide
+  </a>
+
+</div>
+    </section>
+
+    <footer class="financial-footer">
+      <strong>THE CEO'S GIFT TO THE NEXT GENERATION</strong><br>
+      A free financial education initiative by GodSpeed Technologies.<br>
+      Discipline. Patience. Swiftness. Excellence.<br>
+      © 2027 GodSpeed Technologies. Educational purposes only.
+    </footer>
+
+  </main>
+
+  <script>
+   
+async function shareFinancialGift() {
+  const shareData = {
+    title: "Your Money. Your Future.",
+    text: "Discover this free financial literacy gift from GodSpeed Technologies. Learn about saving, banking, shares, investment and more.",
+    url: window.location.href
+  };
+
+  try {
+    if (navigator.share) {
+      await navigator.share(shareData);
+
+      if (window.trackGiftShare) {
+        await window.trackGiftShare();
+      }
+
+    } else if (navigator.clipboard) {
+      await navigator.clipboard.writeText(shareData.url);
+
+      if (window.trackGiftShare) {
+        await window.trackGiftShare();
+      }
+
+      alert("Page link copied. Share it with someone!");
+
+    } else {
+      alert("Copy this page's address and share it with someone.");
+    }
+  } catch (error) {
+    if (error.name !== "AbortError") {
+      console.error("Sharing failed:", error);
+      alert("Unable to share right now. Please try again.");
+    }
+  }
+}
+   </script>
+
+  <script type="module" src="financial-literacy-stats.js"></script>
+</body>
+</html>
