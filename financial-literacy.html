@@ -738,9 +738,9 @@ Remember: First, seek opportunities to earn. Then, learn to manage what you earn
   <script>
    
 
+
 async function shareFinancialGift() {
   const giftUrl = "https://www.republic.beauty/gift-share.html";
-  const giftImageUrl = "https://www.republic.beauty/images/gift.jpg";
 
   const shareMessage = `🎁 THE CEO'S NEW YEAR GIFT!
 
@@ -750,57 +750,38 @@ Explore money, share buying, saving, investment and more.
 
 Learn today. Make wiser financial decisions tomorrow.
 
-🎯 Discover your FREE gift:
-${giftUrl}
-
 — GODSPEED TECHNOLOGIES
 One Ecosystem. Multiple Opportunities.`;
 
   try {
-    const response = await fetch(giftImageUrl);
-
-    if (!response.ok) {
-      throw new Error("Could not load gift image.");
-    }
-
-    const imageBlob = await response.blob();
-
-    const giftFile = new File(
-      [imageBlob],
-      "gift.jpg",
-      { type: "image/jpeg" }
-    );
-
-    if (
-      navigator.share &&
-      navigator.canShare &&
-      navigator.canShare({ files: [giftFile] })
-    ) {
+    if (navigator.share) {
       await navigator.share({
         title: "Your Money. Your Future. | GodSpeed Technologies",
         text: shareMessage,
-        files: [giftFile]
+        url: giftUrl
       });
 
       if (window.trackGiftShare) {
         await window.trackGiftShare();
       }
-
     } else {
-      await navigator.clipboard.writeText(shareMessage);
-
-      alert(
-        "Your message was copied. This browser does not support sharing the gift image as an attachment."
+      await navigator.clipboard.writeText(
+        `${shareMessage}\n\n🎯 Discover your FREE gift:\n${giftUrl}`
       );
-    }
 
+      if (window.trackGiftShare) {
+        await window.trackGiftShare();
+      }
+
+      alert("Gift message copied!");
+    }
   } catch (error) {
     if (error.name !== "AbortError") {
       console.error("Gift sharing failed:", error);
-      alert("Unable to share the gift image. Please try again.");
     }
   }
 }
+
 
    </script>
 
