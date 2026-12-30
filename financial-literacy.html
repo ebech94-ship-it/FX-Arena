@@ -273,10 +273,59 @@
         padding: 16px 14px;
       }
     }
+    /* COMPACT FLOATING ONLINE INDICATOR */
+.gift-online-floating {
+  position: fixed;
+  top: 20px;
+  left: 14px;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 7px 11px;
+  border-radius: 7px;
+
+  background: #101b2b;
+  border: 1px solid rgba(0, 160, 255, .65);
+  box-shadow: 0 2px 12px rgba(0, 123, 255, .2);
+
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.gift-online-floating .gift-online-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #00d68f;
+  box-shadow: 0 0 7px #00d68f;
+}
+
+.gift-online-floating strong {
+  font-size: 13px;
+  color: #55c8ff;
+}
+
+@media (max-width: 600px) {
+  .gift-online-floating {
+    top: 76px;
+    left: 10px;
+    padding: 6px 9px;
+  }
+}
   </style>
 </head>
 
 <body class="financial-page">
+<!-- FLOATING LIVE VISITORS INDICATOR -->
+<div class="gift-online-floating">
+  <span class="gift-online-dot"></span>
+  <strong id="gift-online">0</strong>
+  <span>Online</span>
+</div>
 
   <header class="financial-header">
     <a href="index.html" class="financial-brand">
@@ -387,9 +436,19 @@
 
         <h3>Start with what you have</h3>
         <p>
-          Imagine receiving 10,000 FCFA. Instead of spending
-          everything, you could decide in advance to set aside
-          1,000 FCFA. The amount is small, but the habit matters.
+       
+Imagine receiving 10,000 FCFA. Instead of spending everything, you could decide in advance to set aside 1,000 FCFA. The amount may be small, but the habit matters.
+
+However, let's be realistic: you cannot save if you do not earn. Someone without a source of income cannot simply be expected to save.
+ Even those who earn may struggle because inflation and the high cost of living can make their income barely enough to meet basic needs.
+
+That is why saving requires discipline, but it also requires opportunity. If you have an income, no matter how small, and
+ you consistently manage to set something aside despite your financial limitations, you have achieved something meaningful.
+
+You do not have to save every day. You can save daily, weekly, monthly, or whenever an opportunity allows.
+ The real victory is not how much you save or how frequently you save, but developing the discipline to save whenever your circumstances permit.
+
+Remember: First, seek opportunities to earn. Then, learn to manage what you earn. And whenever you can, save something.
         </p>
 
         <div class="financial-note">
@@ -652,7 +711,7 @@
     </section>
 
     <footer class="financial-footer">
-      <strong>THE CEO'S GIFT TO THE NEXT GENERATION</strong><br>
+      <strong>THE CEO'S  TO THE NEXT GENERATION</strong><br>
       A free financial education initiative by GodSpeed Technologies.<br>
       Discipline. Patience. Swiftness. Excellence.<br>
       © 2027 GodSpeed Technologies. Educational purposes only.

@@ -772,15 +772,9 @@ async function trackOnlineUsers(){
 
     });
 
-
-    const el = document.getElementById(
-      "online-count"
-    );
-
-
-    if(el){
-      el.innerText = online;
-    }
+document.querySelectorAll("#online-count").forEach(el => {
+  el.innerText = online;
+});
 
   });
 
